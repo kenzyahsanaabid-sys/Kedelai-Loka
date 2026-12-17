@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "nama": "Tahu",
+    "harga": "Hubungi kami",
+    "foto": "assets/img/produk/tahu.svg",
+    "deskripsi": "Tahu segar dari kedelai pilihan."
+  },
+  {
+    "id": 2,
+    "nama": "Tempe",
+    "harga": "Hubungi kami",
+    "foto": "assets/img/produk/tempe.svg",
+    "deskripsi": "Tempe segar dari kedelai pilihan."
+  }
+]

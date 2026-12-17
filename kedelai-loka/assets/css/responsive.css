@@ -1,0 +1,7 @@
+@media(max-width:768px){
+.hamburger{display:block}
+.menu{display:none;width:100%;flex-direction:column}
+.menu.buka{display:flex}
+.hero{padding:3.5rem 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

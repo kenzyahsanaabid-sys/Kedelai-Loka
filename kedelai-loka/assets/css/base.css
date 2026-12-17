@@ -1,0 +1,6 @@
+:root{--hijau:#2f6b3a;--krem:#fbf9f2;--kuning:#f2c14e;--teks:#263326}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:var(--krem);color:var(--teks);line-height:1.7}
+img{max-width:100%;display:block}
+h1,h2{color:var(--hijau);line-height:1.25;margin-bottom:1rem}

@@ -1,0 +1,5 @@
+.container{width:min(1100px,92%);margin:auto}
+.section{padding:4rem 0;scroll-margin-top:4rem}
+.alt{background:#eef3e6;border-radius:40px 40px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.5rem}
+ol{padding-left:1.25rem}

@@ -1,0 +1,10 @@
+.navbar{position:sticky;top:0;background:#fff;z-index:9;padding:1rem 0;box-shadow:0 1px 6px #0001}
+.navbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;font-size:1.2rem}
+a{color:var(--hijau);text-decoration:none}
+.menu{display:flex;gap:1.25rem}
+.hamburger{display:none;background:none;border:0;font-size:1.5rem}
+.btn{display:inline-block;background:var(--hijau);color:#fff;border:0;border-radius:99px;padding:.6rem 1.4rem;margin-top:1rem;font:inherit;cursor:pointer}
+.card{background:#fff;border-radius:16px;padding:1rem}
+.faq-item{background:#fff;border-radius:12px;padding:1rem;margin-bottom:.75rem}
+.footer{background:var(--hijau);color:#fff;text-align:center;padding:2rem}
