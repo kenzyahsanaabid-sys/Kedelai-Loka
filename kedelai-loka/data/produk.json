@@ -1,16 +1,7 @@
 [
-  {
-    "id": 1,
-    "nama": "Tahu",
-    "harga": "Hubungi kami",
-    "foto": "assets/img/produk/tahu.svg",
-    "deskripsi": "Tahu segar dari kedelai pilihan."
-  },
-  {
-    "id": 2,
-    "nama": "Tempe",
-    "harga": "Hubungi kami",
-    "foto": "assets/img/produk/tempe.svg",
-    "deskripsi": "Tempe segar dari kedelai pilihan."
-  }
+  { "nama": "Tahu Putih Segar", "deskripsi": "Bertekstur lembut namun padat, dibuat dari sari kedelai murni tanpa pengawet.", "foto": "assets/img/produk/tahu-putih.jpg" },
+  { "nama": "Tempe Daun Pisang", "deskripsi": "Difermentasi dengan ragi pilihan dan dibungkus daun pisang segar yang harum.", "foto": "assets/img/produk/tempe-daun.jpg" },
+  { "nama": "Tahu Kuning Kunyit", "deskripsi": "Direndam ekstrak kunyit alami dan garam dapur pilihan, rasanya kenyal dan gurih.", "foto": "assets/img/produk/tahu-kuning.jpg" },
+  { "nama": "Tempe Kedelai Murni", "deskripsi": "Tempe padat dari biji kedelai utuh, cocok untuk digoreng maupun dibacem.", "foto": "assets/img/produk/tempe-murni.jpg" },
+  { "nama": "Tahu Pong", "deskripsi": "Tahu goreng berongga yang renyah di luar, ringan di dalam.", "foto": "assets/img/produk/tahu-pong.jpg" }
 ]

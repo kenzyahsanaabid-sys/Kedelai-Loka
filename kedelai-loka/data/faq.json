@@ -1,10 +1,6 @@
 [
-  {
-    "tanya": "Bagaimana cara memesan?",
-    "jawab": "Hubungi kami lewat WhatsApp."
-  },
-  {
-    "tanya": "Bagaimana cara menyimpan tahu?",
-    "jawab": "Rendam dalam air bersih dan simpan di kulkas."
-  }
+  { "tanya": "Bagaimana cara memesan produk?", "jawab": "Klik tombol WhatsApp, sebutkan produk dan jumlahnya, lalu kami konfirmasi harga dan jadwal kirim." },
+  { "tanya": "Berapa minimal pemesanan?", "jawab": "Contoh data: minimal 5 kg per produk untuk pemesanan grosir." },
+  { "tanya": "Apakah produk bersertifikat PIRT dan halal?", "jawab": "Contoh data: ya, dokumen dapat dilihat pada bagian legalitas." },
+  { "tanya": "Apakah melayani pengiriman?", "jawab": "Contoh data: melayani antar area Madiun dan sekitarnya." }
 ]

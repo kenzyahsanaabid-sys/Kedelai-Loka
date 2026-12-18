@@ -1,139 +1,128 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kedelai Loka | Tahu dan Tempe Madiun</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/sections.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kedelai Loka | Tahu dan Tempe Madiun</title>
+<meta name="description" content="Home industri tahu dan tempe dari kedelai lokal Madiun.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 <body>
-<header class="navbar">
-  <a class="brand" href="#beranda"><span>KL</span> Kedelai Loka</a>
-  <button class="hamburger" aria-label="Buka menu" aria-expanded="false">☰</button>
-  <nav class="menu">
-    <a class="aktif" href="#beranda">Beranda</a>
-    <a href="#tentang">Tentang Kami</a>
-    <a href="#produk">Produk</a>
-    <a href="#galeri">Galeri</a>
-    <a href="#kontak">Kontak</a>
-  </nav>
-  <a class="btn btn-nav" href="https://wa.me/6280000000000">
-    <svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 8 18.5z"/></svg> Hubungi Kami
-  </a>
+<svg width="0" height="0" style="position:absolute"><clipPath id="concave" clipPathUnits="objectBoundingBox"><path d="M0,0 Q0.5,0.16 1,0 Q0.94,0.5 1,1 Q0.5,0.84 0,1 Q0.06,0.5 0,0Z"/></clipPath></svg>
+
+<header class="header">
+  <div class="container nav">
+    <a href="#beranda" class="logo"><span class="logo-mark"></span>Kedelai Loka</a>
+    <nav class="menu" id="menu">
+      <a href="#beranda" class="active">Beranda</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#produk">Produk</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">💬 Hubungi Kami</a>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
 </header>
 
 <main>
   <section id="beranda" class="hero">
-    <div>
-      <h1>Tahu dan Tempe Segar dari Madiun</h1>
-      <p>Usaha rumahan yang dikerjakan warga sekitar.<br>Siap bermitra dengan pembeli partai besar.</p>
-      <a class="btn" href="#produk">Lihat Produk Kami</a>
-    </div>
-    <svg class="kubah" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 120Q720 -40 1440 120Z"/></svg>
-  </section>
-
-  <section class="keunggulan">
-    <article>
-      <svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>
-      <h3>Home Industri</h3><p>Diproduksi di rumah dengan pengawasan langsung keluarga.</p>
-    </article>
-    <article>
-      <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-8 12-8 12 0M16 5a3 3 0 0 1 0 6M18 14c2 1 3 3 3 6"/></svg>
-      <h3>SDM Lokal</h3><p>Memberdayakan tenaga kerja dari lingkungan sekitar.</p>
-    </article>
-    <article>
-      <svg viewBox="0 0 24 24"><path d="M5 19C4 9 11 4 20 4c0 10-6 16-15 15zM5 19l9-9"/></svg>
-      <h3>Bahan Baku Lokal</h3><p>Menggunakan kedelai pilihan dari pemasok lokal.</p>
-    </article>
-  </section>
-
-  <section id="tentang" class="wadah tentang">
-    <div class="kolase">
-      <img src="assets/img/tentang/foto-1.jpg" alt="Pencucian kedelai">
-      <img src="assets/img/tentang/foto-2.jpg" alt="Pembuatan tahu">
-      <img src="assets/img/tentang/foto-3.jpg" alt="Pengemasan tempe">
-    </div>
-    <div>
-      <h2>Tentang Kami</h2>
-      <h3>Usaha keluarga dari Madiun</h3>
-      <p>Kedelai Loka mengolah kedelai menjadi tahu dan tempe bersama tenaga kerja lokal, dengan menjaga kebersihan di setiap tahap.</p>
-      <a class="btn garis" href="proses-produksi.html">Detail proses produksi →</a>
+    <div class="container">
+      <h1>Tahu &amp; Tempe Segar dari Kedelai Pilihan Madiun</h1>
+      <p>Produk olahan kedelai lokal yang higienis, konsisten, dan terpercaya untuk dapur rumah tangga, mitra kuliner, hingga pasokan grosir.</p>
+      <a class="btn" href="#produk">Lihat Hasil Produksi</a>
     </div>
   </section>
 
-  <section id="produk" class="produk">
-    <svg class="kubah atas" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 120Q720 -40 1440 120Z"/></svg>
-    <div class="wadah tengah">
-      <h2>Hasil Produksi</h2>
-      <p>Dibuat segar untuk dapur rumah, warung, dan pesanan besar.</p>
-      <div class="slider">
-        <article><img src="assets/img/produk/tahu.jpg" alt="Tahu putih"><h3>Tahu Putih</h3><p>Lembut dan padat, cocok digoreng, dikukus, atau dimasak berkuah.</p></article>
-        <article><img src="assets/img/produk/tempe.jpg" alt="Tempe"><h3>Tempe Kedelai</h3><p>Fermentasi merata dengan kedelai utuh yang gurih saat dimasak.</p></article>
-        <article><img src="assets/img/produk/tahu-goreng.jpg" alt="Tahu goreng"><h3>Tahu Goreng</h3><p>Tahu berkulit keemasan yang praktis untuk lauk dan camilan.</p></article>
+  <section class="features">
+    <div class="container">
+      <div class="features-card reveal">
+        <div class="feat"><span class="ico">🏠</span><div><h3>Home Industri</h3><p>Dikelola dengan standar kebersihan pangan modern untuk menjaga mutu harian.</p></div></div>
+        <div class="feat"><span class="ico">👥</span><div><h3>SDM Lokal</h3><p>Memberdayakan perajin berpengalaman dari warga sekitar Madiun.</p></div></div>
+        <div class="feat"><span class="ico">🌱</span><div><h3>Bahan Baku Lokal</h3><p>Kedelai pilihan hasil panen petani lokal untuk rasa gurih alami.</p></div></div>
       </div>
-      <button class="bulat" data-geser="-1" aria-label="Produk sebelumnya">‹</button>
-      <button class="bulat" data-geser="1" aria-label="Produk berikutnya">›</button><br>
-      <a class="btn" href="https://wa.me/6280000000000">Tanyakan produk kami</a>
     </div>
   </section>
 
-  <section id="galeri" class="galeri tengah">
-    <h2>Galeri</h2>
-    <div class="coverflow">
-      <img src="assets/img/galeri/1.jpg" alt="Kegiatan 1">
-      <img src="assets/img/galeri/2.jpg" alt="Kegiatan 2">
-      <img src="assets/img/galeri/3.jpg" alt="Kegiatan 3">
-      <img src="assets/img/galeri/4.jpg" alt="Kegiatan 4">
-      <img src="assets/img/galeri/5.jpg" alt="Kegiatan 5">
+  <section id="tentang" class="section">
+    <div class="container about">
+      <div class="collage reveal"><div class="c1"></div><div class="c2"></div><div class="c3 wide"></div></div>
+      <div class="reveal">
+        <h2>Tentang Kedelai Loka</h2>
+        <h3 class="sub">Dedikasi Keluarga untuk Pangan Lokal Berkualitas</h3>
+        <p>Berawal dari usaha keluarga di Madiun, Kedelai Loka tumbuh menjadi mitra penyedia tahu dan tempe yang mengutamakan kesegaran harian tanpa bahan pengawet. Setiap batch melalui penyortiran ketat dan fermentasi alami yang terkontrol.</p>
+        <a class="btn btn-outline" href="proses-produksi.html">Detail proses produksi →</a>
+      </div>
     </div>
-    <button class="bulat" data-putar="-1" aria-label="Foto sebelumnya">‹</button>
-    <span class="pil">Kumpulan galeri kegiatan</span>
-    <button class="bulat" data-putar="1" aria-label="Foto berikutnya">›</button>
+  </section>
+
+  <section id="produk" class="section produk dome">
+    <div class="container">
+      <div class="center reveal"><h2>Hasil Produksi</h2><p class="lead">Varian tahu dan tempe segar yang diproduksi setiap subuh.</p></div>
+      <div class="slider" id="produk-track"></div>
+      <div class="slide-ctrl">
+        <button class="circle" id="slide-prev" aria-label="Sebelumnya">‹</button>
+        <div class="bar" id="slide-bar"><span></span></div>
+        <button class="circle" id="slide-next" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="center"><a class="btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">💬 Tanyakan produk kami</a></div>
+    </div>
+  </section>
+
+  <section id="galeri" class="section galeri">
+    <div class="container reveal"><h2>Galeri</h2></div>
+    <div class="stage" id="galeri-stage"></div>
+    <div class="slide-ctrl">
+      <button class="circle" id="g-prev" aria-label="Sebelumnya">‹</button>
+      <span class="pill">Kumpulan galeri kegiatan</span>
+      <button class="circle" id="g-next" aria-label="Berikutnya">›</button>
+    </div>
   </section>
 
   <section id="kontak" class="kontak">
-    <svg width="0" height="0"><clipPath id="cekung" clipPathUnits="objectBoundingBox">
-      <path d="M0 0Q.5 .12 1 0Q.95 .5 1 1Q.5 .88 0 1Q.05 .5 0 0Z"/>
-    </clipPath></svg>
-    <div class="bingkai">
-      <div class="kartu tengah"><div class="brand"><span>KL</span></div><h3>Informasi kontak dan lokasi</h3><p>Hubungi kami bila perlu</p></div>
+    <div class="frame">
+      <div class="frame-card reveal">
+        <div class="logo"><span class="logo-mark"></span>Kedelai Loka</div>
+        <h2>Informasi kontak dan lokasi</h2>
+        <p>Hubungi kami bila perlu</p>
+      </div>
     </div>
-    <div class="kartu sosmed">
-      <a href="https://wa.me/6280000000000"><b>WA</b> WhatsApp</a>
-      <a href="#"><b>IG</b> Instagram</a>
-      <a href="mailto:email@contoh.com"><b>@</b> Email</a>
-      <a href="#"><b>X</b> Twitter</a>
-      <a href="#"><b>TT</b> TikTok</a>
-      <a href="#"><b>FB</b> Facebook</a>
+    <div class="container">
+      <div class="contact-card reveal"><div class="contact-grid" id="kontak-list"></div></div>
+      <h2 class="center loc-title">Informasi lokasi</h2>
+      <div class="map reveal"><iframe title="Peta lokasi" src="https://www.google.com/maps?q=Madiun&output=embed" loading="lazy"></iframe></div>
     </div>
-    <h2 class="tengah">Informasi lokasi</h2>
-    <iframe class="peta" title="Peta lokasi" loading="lazy" src="https://www.google.com/maps?q=Madiun&output=embed"></iframe>
   </section>
 </main>
 
-<footer>
-  <div class="wadah kolom">
-    <div>
-      <div class="brand"><span>KL</span> Kedelai Loka</div>
-      <p>Usaha rumahan tahu dan tempe dari Madiun.</p>
-      <p><a href="#">Instagram</a> · <a href="#">Facebook</a> · <a href="#">TikTok</a></p>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark"></span>Kedelai Loka</div>
+        <p class="muted">Rumah produksi tahu dan tempe lokal di Madiun yang menjaga kesegaran, kebersihan, dan keberlanjutan petani kedelai daerah.</p>
+      </div>
+      <div><h3>Kontak</h3><ul class="info" id="footer-kontak"></ul></div>
+      <div><h3>FAQ (Pertanyaan Umum)</h3><div id="faq-list"></div></div>
     </div>
-    <div>
-      <h3>Kontak</h3>
-      <p>📍 Isi alamat, Madiun<br>✉️ email@contoh.com<br>📞 0800-0000-0000<br>🕒 Isi jam operasional</p>
-    </div>
-    <div>
-      <h3>FAQ (Pertanyaan Umum)</h3>
-      <details><summary>Bagaimana cara memesan?</summary><p>Hubungi kami lewat WhatsApp.</p></details>
-      <details><summary>Berapa minimal pemesanan?</summary><p>Isi jumlah minimal.</p></details>
-      <details><summary>Apakah ada sertifikat PIRT dan halal?</summary><p>Isi status sertifikat.</p></details>
-      <details><summary>Apakah bisa dikirim?</summary><p>Isi area dan biaya kirim.</p></details>
+    <div class="badges"><span class="badge">✓ NIB</span><span class="badge">✓ PIRT</span><span class="badge">✓ Halal</span></div>
+    <div class="bottom">
+      <span>© <span id="year">2026</span> Kedelai Loka. Seluruh hak cipta dilindungi.</span>
+      <span><a href="#">Kebijakan Privasi</a> &nbsp;·&nbsp; <a href="#">Syarat dan Ketentuan</a></span>
     </div>
   </div>
-  <div class="tengah"><span class="pil">NIB</span> <span class="pil">PIRT</span> <span class="pil">Halal</span></div>
-  <div class="wadah bawah"><span>© 2026 Kedelai Loka</span><span><a href="#">Kebijakan Privasi</a> · <a href="#">Syarat dan Ketentuan</a></span></div>
 </footer>
-<script src="assets/js/main.js"></script>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/product-slider.js" defer></script>
+<script src="assets/js/carousel-3d.js" defer></script>
+<script src="assets/js/faq.js" defer></script>
+<script src="assets/js/scroll-reveal.js" defer></script>
+<script src="assets/js/data-loader.js" defer></script>
 </body>
 </html>

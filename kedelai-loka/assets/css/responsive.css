@@ -1,7 +1,18 @@
-@media(max-width:768px){
-.hamburger{display:block}
-.menu{display:none;width:100%;flex-direction:column}
-.menu.buka{display:flex}
-.hero{padding:3.5rem 0}
+@media(max-width:900px){
+  .nav>.btn{display:none}
+  .burger{display:block}
+  .menu{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:16px;padding:20px 5%;background:#fff;border-bottom:1px solid #e5e7eb}
+  .menu.open{display:flex}
+  .features-card,.about,.footer-grid,.contact-grid{grid-template-columns:1fr}
+  .feat{border-right:0;border-bottom:1px solid #eee}
+  .card{flex-basis:calc((100% - 28px)/2)}
+  .about{gap:36px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:560px){
+  .card{flex-basis:85%}
+  .stage{height:320px}
+  .g-item{width:220px;height:260px;margin:-130px 0 0 -110px}
+  .frame{padding:110px 4% 150px}
+  .frame-card{padding:20px 22px}
+  .bottom{flex-direction:column}
+}

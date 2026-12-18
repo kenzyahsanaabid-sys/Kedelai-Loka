@@ -1,4 +1,6 @@
-muatData('faq').then(list => {
-  document.getElementById('faq-list').innerHTML = list.map(f =>
-    `<details class="faq-item"><summary>${f.tanya}</summary><p>${f.jawab}</p></details>`).join('');
-}).catch(console.error);
+function initFaq() {
+  const all = document.querySelectorAll("#faq-list details");
+  all.forEach((d) => d.addEventListener("toggle", () => {
+    if (d.open) all.forEach((o) => { if (o !== d) o.open = false; });
+  }));
+}

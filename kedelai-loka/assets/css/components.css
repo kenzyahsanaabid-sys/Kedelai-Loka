@@ -1,10 +1,20 @@
-.navbar{position:sticky;top:0;background:#fff;z-index:9;padding:1rem 0;box-shadow:0 1px 6px #0001}
-.navbar .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.brand{font-weight:700;font-size:1.2rem}
-a{color:var(--hijau);text-decoration:none}
-.menu{display:flex;gap:1.25rem}
-.hamburger{display:none;background:none;border:0;font-size:1.5rem}
-.btn{display:inline-block;background:var(--hijau);color:#fff;border:0;border-radius:99px;padding:.6rem 1.4rem;margin-top:1rem;font:inherit;cursor:pointer}
-.card{background:#fff;border-radius:16px;padding:1rem}
-.faq-item{background:#fff;border-radius:12px;padding:1rem;margin-bottom:.75rem}
-.footer{background:var(--hijau);color:#fff;text-align:center;padding:2rem}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.show{opacity:1;transform:none}
+.card{flex:0 0 calc((100% - 56px)/3);scroll-snap-align:start;background:#fff;border-radius:22px;box-shadow:var(--shadow);overflow:hidden;transition:transform .3s}
+.card:hover{transform:translateY(-8px)}
+.photo-wrap{height:240px;overflow:hidden;background:#dfe7d6}
+.photo{height:100%;background:center/cover;transition:transform .5s}
+.card:hover .photo{transform:scale(1.07)}
+.card-body{padding:20px 22px 24px}
+.card-body h3{font-size:18px;margin-bottom:6px}
+.card-body p{font-size:14px;color:var(--muted)}
+.circle{width:40px;height:40px;border-radius:50%;border:1.5px solid #cfd6c8;background:#fff;font-size:20px;cursor:pointer;transition:.25s}
+.circle:hover{background:var(--green-700);color:#fff;transform:scale(1.08)}
+.pill{padding:10px 26px;border-radius:999px;background:#fff;border:1.5px solid var(--green-700);font:600 14px Poppins,sans-serif;color:var(--green-700)}
+details{background:#fff;border-radius:12px;padding:14px 18px;margin-bottom:10px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none;font:500 14px Poppins,sans-serif}
+summary::after{content:"+";color:var(--green-500);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;font-size:14px;color:var(--muted)}
+.badge{padding:6px 16px;border-radius:999px;background:#fff;border:1px solid #d9d4c0;font:600 12px Poppins,sans-serif;color:var(--green-700)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}

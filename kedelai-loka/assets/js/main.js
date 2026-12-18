@@ -1,25 +1,33 @@
-const slider = document.querySelector('.slider');
-document.querySelectorAll('[data-geser]').forEach(b => b.addEventListener('click', () => {
-  slider.scrollBy({ left: slider.firstElementChild.offsetWidth * b.dataset.geser, behavior: 'smooth' });
-}));
+const menu = document.querySelector("#menu");
+document.querySelector("#burger").addEventListener("click", () => menu.classList.toggle("open"));
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => menu.classList.remove("open")));
+document.querySelector("#year").textContent = new Date().getFullYear();
+/* Garis navbar mengikuti section yang sedang dilihat */
+const navLinks = document.querySelectorAll("#menu a");
+const navSections = [...navLinks]
+  .map((a) => document.querySelector(a.getAttribute("href")))
+  .filter(Boolean);
 
-const foto = [...document.querySelectorAll('.coverflow img')];
-let tengah = 2;
-function aturGaleri() {
-  const jarak = window.innerWidth < 800 ? 90 : 220;
-  foto.forEach((f, i) => {
-    let d = (i - tengah + foto.length) % foto.length;
-    if (d > 2) d -= foto.length;
-    f.style.transform = `translateX(${d * jarak}px) rotateY(${d * -22}deg) scale(${1 - Math.abs(d) * 0.18})`;
-    f.style.filter = `brightness(${1 - Math.abs(d) * 0.3})`;
-    f.style.zIndex = 3 - Math.abs(d);
-    f.style.border = d ? '0' : '4px solid #7CB342';
-    f.style.boxShadow = d ? 'none' : '0 0 40px rgba(124,179,66,.6)';
+function setActiveNav() {
+  const y = window.scrollY + 140; // 140 = tinggi navbar + sedikit ruang
+  let current = navSections[0];
+
+  navSections.forEach((s) => {
+    const top = s.getBoundingClientRect().top + window.scrollY;
+    if (top <= y) current = s;
   });
+
+  // kalau sudah di dasar halaman, anggap bagian terakhir (Kontak) yang aktif
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+    current = navSections[navSections.length - 1];
+  }
+
+  navLinks.forEach((a) =>
+    a.classList.toggle("active", a.getAttribute("href") === "#" + current.id)
+  );
 }
-document.querySelectorAll('[data-putar]').forEach(b => b.addEventListener('click', () => {
-  tengah = (tengah + Number(b.dataset.putar) + foto.length) % foto.length;
-  aturGaleri();
-}));
-window.addEventListener('resize', aturGaleri);
-aturGaleri();
+
+window.addEventListener("scroll", setActiveNav, { passive: true });
+window.addEventListener("resize", setActiveNav);
+window.addEventListener("load", setActiveNav);
+setActiveNav();

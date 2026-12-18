@@ -1,20 +1,7 @@
 [
-  {
-    "id": 1,
-    "nama": "Kegiatan 1",
-    "foto": "assets/img/galeri/kegiatan-1.svg",
-    "deskripsi": "Ceritakan kegiatan di foto ini."
-  },
-  {
-    "id": 2,
-    "nama": "Kegiatan 2",
-    "foto": "assets/img/galeri/kegiatan-2.svg",
-    "deskripsi": "Ceritakan kegiatan di foto ini."
-  },
-  {
-    "id": 3,
-    "nama": "Kegiatan 3",
-    "foto": "assets/img/galeri/kegiatan-3.svg",
-    "deskripsi": "Ceritakan kegiatan di foto ini."
-  }
+  { "judul": "Perendaman kedelai", "foto": "assets/img/galeri/galeri-1.jpg" },
+  { "judul": "Penggilingan", "foto": "assets/img/galeri/galeri-2.jpg" },
+  { "judul": "Pencetakan tahu", "foto": "assets/img/galeri/galeri-3.jpg" },
+  { "judul": "Fermentasi tempe", "foto": "assets/img/galeri/galeri-4.jpg" },
+  { "judul": "Pengemasan", "foto": "assets/img/galeri/galeri-5.jpg" }
 ]

@@ -1,7 +1,15 @@
-const slider = document.getElementById('slider');
-muatData('produk').then(list => {
-  slider.innerHTML = list.map(p => `<a class="card" href="produk-detail.html?id=${p.id}">
-    <img src="${p.foto}" alt="${p.nama}"><h3>${p.nama}</h3><p>${p.harga}</p></a>`).join('');
-}).catch(console.error);
-document.querySelectorAll('[data-geser]').forEach(b =>
-  b.addEventListener('click', () => slider.scrollBy({ left: 296 * b.dataset.geser, behavior: 'smooth' })));
+function initProductSlider() {
+  const t = document.querySelector("#produk-track");
+  const bar = document.querySelector("#slide-bar span");
+  const step = () => t.querySelector(".card").offsetWidth + 28;
+  document.querySelector("#slide-prev").onclick = () => t.scrollBy({ left: -step(), behavior: "smooth" });
+  document.querySelector("#slide-next").onclick = () => t.scrollBy({ left: step(), behavior: "smooth" });
+  const update = () => {
+    const max = t.scrollWidth - t.clientWidth, vis = t.clientWidth / t.scrollWidth * 100;
+    bar.style.width = vis + "%";
+    bar.style.marginLeft = (max > 0 ? t.scrollLeft / max * (100 - vis) : 0) + "%";
+  };
+  t.addEventListener("scroll", update);
+  window.addEventListener("resize", update);
+  update();
+}
